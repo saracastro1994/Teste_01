@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Premium | Antigravity</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Calculadora <span>Premium</span></h1>
+            <p>Design moderno alimentado por Sara Castro</p>
+        </header>
+
+        <main class="calculator-card">
+            <div class="input-group">
+                <input type="number" id="num1" placeholder="Primeiro número" step="any">
+                <input type="number" id="num2" placeholder="Segundo número" step="any">
+            </div>
+
+            <div class="operations-grid">
+                <button onclick="realizarCalculo('soma')" title="Somar">+</button>
+                <button onclick="realizarCalculo('subtracao')" title="Subtrair">-</button>
+                <button onclick="realizarCalculo('multiplicacao')" title="Multiplicar">×</button>
+                <button onclick="realizarCalculo('divisao')" title="Dividir">÷</button>
+            </div>
+
+            <div id="result-container" class="result-container hidden">
+                <p>Resultado:</p>
+                <h2 id="result-value">0</h2>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
